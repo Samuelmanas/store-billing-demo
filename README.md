@@ -117,3 +117,6 @@ Includes:
 - Purchase price history is preserved for every stock purchase.
 - Weighted-average purchase price is calculated using quantity received as the weighting basis.
 - Existing product records remain compatible with the previous `quantity` and `purchasePrice` fields.
+
+---
+Developed By ***Samuel Manas***
