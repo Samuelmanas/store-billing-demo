@@ -1,4 +1,4 @@
-# Family Store Billing — Version 1 (Realtime Database)
+# Family Store Billing Application
 
 Simple responsive billing + inventory web application.
 
